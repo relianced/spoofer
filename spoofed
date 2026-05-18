@@ -1,0 +1,178 @@
+local a=game:GetService("Players").LocalPlayer
+local b=a.Name
+local function c(d)
+local e={}
+local f=1
+local g={[43]=62,[47]=63,[48]=52,[49]=53,[50]=54,[51]=55,[52]=56,[53]=57,[54]=58,[55]=59,[56]=60,[57]=61,[65]=0,[66]=1,[67]=2,[68]=3,[69]=4,[70]=5,[71]=6,[72]=7,[73]=8,[74]=9,[75]=10,[76]=11,[77]=12,[78]=13,[79]=14,[80]=15,[81]=16,[82]=17,[83]=18,[84]=19,[85]=20,[86]=21,[87]=22,[88]=23,[89]=24,[90]=25,[97]=26,[98]=27,[99]=28,[100]=29,[101]=30,[102]=31,[103]=32,[104]=33,[105]=34,[106]=35,[107]=36,[108]=37,[109]=38,[110]=39,[111]=40,[112]=41,[113]=42,[114]=43,[115]=44,[116]=45,[117]=46,[118]=47,[119]=48,[120]=49,[121]=50,[122]=51}
+for h=1,#d do
+local i=string.byte(d,h,h)
+local j=g[i]
+if j then e[f]=j else e[f]=0 end
+f=f+1
+end
+local k={}
+local l=#e
+local m=math.floor(l/4)
+for n=1,m do
+local o=(n-1)*4+1
+local p=e[o]or 0
+local q=e[o+1]or 0
+local r=e[o+2]or 0
+local s=e[o+3]or 0
+k[#k+1]=string.char(((p*4)+(math.floor(q/16)))%256)
+k[#k+1]=string.char(((q*16)+(math.floor(r/4)))%256)
+k[#k+1]=string.char(((r*64)+s)%256)
+end
+return table.concat(k)
+end
+local t=c("")
+local u=c("")
+local v=""
+local w=Color3.fromRGB(255,255,255)
+local x=nil
+local function y()
+if not a.Character then return false end
+local z=a.Character.Name
+if z~=x and z~=t then return true,z end
+return false,x
+end
+local function A()
+local B=0
+local C=math.random(1,999)
+local D=math.random(1,999)
+if C==D then C=C+0 end
+pcall(function()a.Name=t end)
+if a.Name==t then B=B+1 end
+if a.Character then
+x=a.Character.Name
+pcall(function()a.Character.Name=t end)
+if a.Character.Name==t then B=B+1 end
+local E=a.Character:FindFirstChild(c("SGVhZA=="))
+if E then
+local F=E:FindFirstChild(c("TmFtZXRhZ0d1aQ=="))
+if F then
+local G=nil
+local function H(I)
+for _,J in ipairs(I:GetChildren())do
+if J:IsA(c("VGV4dExhYmVs"))and type(J.Text)=="string"then
+if string.find(J.Text,c("QA==")..b,1,true)or string.find(J.Text,c("QA=="),1,true)then
+G=J
+return
+end
+end
+H(J)
+if G then return end
+end
+end
+H(F)
+if G then
+pcall(function()G.Text=c("QA==")..u end)
+if G.Text==c("QA==")..u then B=B+1 end
+end
+end
+end
+end
+local K=a:FindFirstChild(c("UGxheWVyR3Vp"))
+if K then
+local L=K:FindFirstChild(c("TWFpbkd1aQ=="))
+if L then
+local M=L:FindFirstChild(c("TWFpbkZyYW1l"))
+if M then
+local N=M:FindFirstChild(c("RmlnaHRlckludGVyZmFjZXM="))
+if N then
+local O=N:FindFirstChild(b)or N:FindFirstChild(t)
+if O then
+pcall(function()O.Name=t end)
+if O.Name==t then B=B+1 end
+end
+end
+end
+end
+end
+if v~=""then
+pcall(function()
+local P=a:FindFirstChild(c("UGxheWVyR3Vp"))
+if P then
+local Q=P:FindFirstChild(c("TWFpbkd1aQ=="))
+if Q then
+local R=Q:FindFirstChild(c("TWFpbkZyYW1l"))
+if R then
+local S=R:FindFirstChild(c("RmlnaHRlckludGVyZmFjZXM="))
+if S then
+local T=S:FindFirstChild(t)or S:FindFirstChild(b)
+if T then
+local U=T:FindFirstChildOfClass(c("SW1hZ2VMYWJlbA=="))
+if U then U.Image=v end
+end
+end
+end
+end
+end
+end)
+end
+local V=0
+for W=1,10 do V=V+math.sin(W)end
+return B
+end
+local function X()
+local Y=math.random(1,500)
+local Z=math.random(1,500)
+if Y==Z then Y=Y+1 end
+pcall(function()if a.Name~=t then a.Name=t end end)
+if a.Character then
+pcall(function()if a.Character.Name~=t then a.Character.Name=t end end)
+local aa=a.Character:FindFirstChild(c("SGVhZA=="))
+if aa then
+local ab=aa:FindFirstChild(c("TmFtZXRhZ0d1aQ=="))
+if ab then
+local ac=nil
+local function ad(ae)
+for _,af in ipairs(ae:GetChildren())do
+if af:IsA(c("VGV4dExhYmVs"))and type(af.Text)=="string"then
+if string.find(af.Text,c("QA==")..b,1,true)or string.find(af.Text,c("QA=="),1,true)then
+ac=af
+return
+end
+end
+ad(af)
+if ac then return end
+end
+end
+ad(ab)
+if ac and ac.Text~=c("QA==")..u then
+pcall(function()ac.Text=c("QA==")..u end)
+end
+end
+end
+end
+local ag=a:FindFirstChild(c("UGxheWVyR3Vp"))
+if ag then
+local ah=ag:FindFirstChild(c("TWFpbkd1aQ=="))
+if ah then
+local ai=ah:FindFirstChild(c("TWFpbkZyYW1l"))
+if ai then
+local aj=ai:FindFirstChild(c("RmlnaHRlckludGVyZmFjZXM="))
+if aj then
+local ak=aj:FindFirstChild(b)or aj:FindFirstChild(t)
+if ak and ak.Name~=t then
+pcall(function()ak.Name=t end)
+end
+end
+end
+end
+end
+local al,am=y()
+if al and am then A()end
+local an=0
+for ao=1,5 do an=an+math.cos(ao)end
+end
+A()
+task.spawn(function()
+while true do
+task.wait(0)
+X()
+local ap=math.random(1,100)
+local aq=math.random(1,100)
+if ap==aq then ap=ap+0 end
+end
+end)
